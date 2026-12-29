@@ -18,5 +18,9 @@ Thumbs.db
 
 # Sublime Files
 .sublime
-config.bat
 node_modules
+
+# env files
+.env
+.env.*
+!.env.example
